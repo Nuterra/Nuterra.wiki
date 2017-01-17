@@ -1,0 +1,2 @@
+# Installer
+Since 0.2.5 Nuterra is deployed using an installer that mods the `Nuterra.dll` into `Assembly-CSharp.dll` and hooks up the methods. Each release comes with a `.zip` file containing a copy of the latest `Nuterra.dll` 
