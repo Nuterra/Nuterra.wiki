@@ -1,9 +1,4 @@
-# Terra Tech 0.7.2 (Stable)
-## General
-- Build with Unity Editor 5.4.0f3
-- Has launcher
-
-## Layers
+# Layers (Terra Tech 0.7.2 Stable)
 The layers for the game as configured in the Unity Editor are as follows:
 ```
 0 = Default
