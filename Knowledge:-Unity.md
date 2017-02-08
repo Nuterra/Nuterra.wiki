@@ -1,7 +1,10 @@
-# Layers
-The layers for the game as configured in the unity editor are as follows:
+# Terra Tech 0.7.2 (Stable)
+## General
+- Build with Unity Editor 5.4.0f3
+- Has launcher
 
-# Terra Tech 0.7.2 (STABLE)
+## Layers
+The layers for the game as configured in the Unity Editor are as follows:
 ```
 0 = Default
 1 = TransparentFX
