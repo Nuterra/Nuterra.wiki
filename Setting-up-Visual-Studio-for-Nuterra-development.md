@@ -26,6 +26,6 @@ Using Visual Studio, you can make running the installer easier by setting it as 
 1. Make `Nuterra.Installer` the executing project of the solution.
 ![](http://image.prntscr.com/image/2b24887db63b4f31aeb472ee68cc04eb.png)
 
-2. Set commandline arguments so the installer knows where TerraTech is located. Template: `--dir "PATH_TO_YOUR_TERRA_TECH_ROOT_DIRECTORY"`
+2. Set commandline arguments so the installer knows where TerraTech is located. Template: `--dir "PATH_TO_TERRATECH"`
 
 ![](http://image.prntscr.com/image/4d3458f7c2534a8fa3d6734b670e8d98.png)
