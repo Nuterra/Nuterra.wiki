@@ -1,6 +1,4 @@
 # Prerequisites
-
-
 - TerraTech
 - Visual Studio
 - UnityEditor [5.4.0f3](https://unity3d.com/get-unity/download/archive)
