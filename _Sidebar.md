@@ -9,6 +9,7 @@
   + [Block Prefabs](https://github.com/maritaria/nuterra/wiki/Block-prefabs)
   + [Hashes](https://github.com/Nuterra/nuterra/wiki/Hashes-for-Assembly-CSharp)
   + [Block events](https://github.com/Nuterra/nuterra/wiki/Block-events)
+  + [Nuterra internals](https://github.com/Nuterra/nuterra/wiki/Internal-workings-of-Nuterra)
 + [Mods](https://github.com/maritaria/nuterra/wiki/)
   + [Custom Cursor](https://github.com/maritaria/nuterra/wiki/Custom-Cursor-Mod)
   + [Maritaria](https://github.com/maritaria/nuterra/wiki/Maritaria-Mod)
