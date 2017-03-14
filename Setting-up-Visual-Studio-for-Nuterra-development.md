@@ -7,7 +7,7 @@
 Download the source of the Nuterra repository to a local folder on your computer.
 
 # Build process
-You no longer need to run projects as executables, the build process is now automated to install Nuterra and mod projects into TerraTech. To do this correctly, you need to make a file in the `/build` folder specifying your install location.
+The build process is automated to install Nuterra and mod projects into TerraTech. To do this correctly, you need to make a file in the `/build` folder specifying your install location:
 
 **Example** `build/Nuterra.User.xml`
 ```xml
