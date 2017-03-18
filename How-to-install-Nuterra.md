@@ -1,13 +1,13 @@
 # Installer
 Since 0.2.5 Nuterra is deployed using an installer that mods `Nuterra.dll` into `Assembly-CSharp.dll` and hooks up the methods. Each release comes with a `.zip` file containing a copy of the `Nuterra.dll` and needed resources.
 
-1. Download the Nuterra.zip package from the release you want to install.
-2. Put the package in the TerraTech root directory.
+1. Download the `Nuterra-*.zip` package from the release you want to install.
+2. Shut down the game if it is running
 3. Unpack the package, when installing over an existing version you may be prompted when overriding existing files.
 4. Run `Nuterra.Installer.exe` to install Nuterra.
 
 # Mac / linux
-No support yet, this is being worked on. At the moment you will have get the modded binaries elsewhere. You can download mod.zip on the latest release to get access to nuterra resources the mod requires.
+No support yet, this is being worked on. At the moment you will have get the modded binaries elsewhere. You can download the `.zip` on the latest release to get access to Nuterra resources the mod requires.
 
 # Troubleshooting
 ## Missing `Assembly-CSharp.dll`
